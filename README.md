@@ -148,5 +148,5 @@ healthcare_dbt/
 
 ![Dashboard preview](Dashboards/photo1.png)
 ![Dashboard preview](Dashboards/photo2.png)
-![Dashboard preview](Dashboards/photo 3.png)
+![Dashboard preview](Dashboards/photo3.png)
 
