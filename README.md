@@ -150,4 +150,30 @@ healthcare_dbt/
 ![Dashboard preview](Dashboards/photo2.png)
 ![Dashboard preview](Dashboards/photo3.png)
 
+## 💡 Key Insights
 
+### Providers and organizations
+- **California leads in providers** with about 258K, followed by Texas (206K),
+  New York (193K) and Florida (185K).
+- **California also has the most organizations** (31.3K of 286.5K),
+  ahead of Texas (26.4K) and Florida (25.1K).
+
+### Payments
+- **Four states stand out:** California, Florida, Texas and New York received
+  about 37% of the $80.9bn in medical (non-drug) Medicare payments.
+- **Florida ranks 2nd in payment** ($7.8bn) but 4th in provider count.
+- **Top specialties by payment:** Nurse Practitioner ($10.2bn),
+  Ophthalmology ($8.2bn) and Internal Medicine ($7.9bn).
+
+### Patients
+- **More patients are female** (about 57%) than male (43%).
+- **Ages 65–74 are the largest group** (about 43%), and about half
+  are 75 or older.
+- **Most patients with a reported race are White** (about 85%).
+
+## ⚠️ Limitations
+- Patient figures are summed across providers, so one person can be counted
+  more than once.
+- CMS hides small counts, so demographic totals are incomplete.
+- Providers enrolled in several states may be counted in each.
+- Payment figures exclude drug payments
