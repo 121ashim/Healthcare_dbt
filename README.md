@@ -146,9 +146,7 @@ healthcare_dbt/
 
 ---
 
-## 🗺️ Roadmap
-
-- [ ] Full column-level documentation for all exposed fields
-- [ ] GitHub Actions CI to run `dbt build` on pull requests
-- [ ] Power BI report build-out (in progress)
+![Dashboard preview](Dashboards/photo1.png)
+![Dashboard preview](Dashboards/photo2.png)
+![Dashboard preview](Dashboards/photo 3.png)
 
